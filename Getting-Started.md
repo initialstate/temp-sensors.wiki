@@ -10,4 +10,4 @@ The setup for each sensor node is going to cost ~$31 plus shipping, taxes, and t
 
 We are using the DHT22 temperature/humidity sensor because of its temperature accuracy (+/- 0.5 °C), humidity range (0–100%), and low cost. We also want something really easy to wire up without having to add a pull-up resistor or anything funky.
 
-[<< Introduction](Introduction) - [Assembly >>](Assembly)
+[<< Introduction](Home) - [Assembly >>](Assembly)
