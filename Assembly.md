@@ -6,4 +6,4 @@ With the Pi Zero WH snapped into the case and the micro SD card inserted:
 
 ![1_3XovAtIBml8gSsWGY8tGxw](https://user-images.githubusercontent.com/43038812/64294416-63230800-cf34-11e9-86aa-93ae8d4b3241.jpeg)
 
-[<< Getting Started](Getting-Started) - [Software >>](Software)
+[<< Getting Started](Getting-Started) - [Software Setup >>](Software-Setup)
