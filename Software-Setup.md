@@ -13,3 +13,4 @@ You have everything you need to communicate with your sensor. Next, you need a d
 `
 $ sudo pip install ISStreamer
 `
+[<< Getting Started](Getting-Started) - [Python Script >>](Python-Script)
