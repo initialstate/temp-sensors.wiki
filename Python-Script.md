@@ -31,7 +31,7 @@ while True:
 * Line 6 - This value should be unique for each node/temperature sensor. This could be your sensor node’s room name, physical location, unique identifier, or whatever. Just make sure it is unique for each node to ensure that the data from this node goes to its own data stream in your dashboard.
 * Line 7 - This is the name of the data bucket. This can be changed at any time in the Initial State UI.
 * Line 8 - This is your bucket key. It needs to be the same bucket key for every node you want displayed in the same dashboard.
-* Line 9 - This is your Initial State account access key. Copy+paste this key from your Initial State account.
+* Line 9 - This is your [Initial State account access key](https://support.initialstate.com/hc/en-us/articles/360002911931-Finding-an-Access-Key?utm_source=instructable&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Network%20of%20Temp%20Sensors%20-%20%5BFUS%5D%20-%20access%20key). Copy and paste this key from your Initial State account.
 * Line 10 - This is the time between sensor reads. Change accordingly.
 * Line 11 - You can specify metric or imperial units on line 11.
 
