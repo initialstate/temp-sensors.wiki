@@ -8,4 +8,4 @@ Combining all three temperature streams into a single tile (more info) gives us 
 
 You can choose to add a background image to your dashboard.
 
-[<< Python Script](Python-Script) - [Auto-Run & Monitor Process/IP >>](Auto-Run-&-Monitor-Process/IP)
+[<< Python Script](Python-Script) - [Auto-Run & Monitor Process/IP >>](Auto-Run-&-Monitor-Process-and-IP)
