@@ -1,3 +1,5 @@
+![1_TmvN4pcNaNnX5CbzJf-UqA](https://user-images.githubusercontent.com/43038812/64348840-7fb65300-cfbb-11e9-9b9d-ee8eb2f625c5.jpg)
+
 This is a perfect application for a $14 Raspberry Pi Zero WH as this device is compact, inexpensive, powerful, and has built-in WiFi. Here is the list of everything we need per sensor node and the approximate cost:
 
 * Raspberry Pi Zero WH ($14)
